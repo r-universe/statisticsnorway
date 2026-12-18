@@ -7,7 +7,7 @@
 	url = https://github.com/statisticsnorway/ssb-calibratessb
 [submodule "GISSB"]
 	path = GISSB
-	url = https://github.com/statisticsnorway/gissb
+	url = https://github.com/statisticsnorway/ssb-gissb
 [submodule "GaussSuppression"]
 	path = GaussSuppression
 	url = https://github.com/statisticsnorway/ssb-gausssuppression
